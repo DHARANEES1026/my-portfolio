@@ -1,0 +1,118 @@
+<!DOCTYPE HTML>
+<html lang="en">
+    <head>
+        <title>Portfolio</title>
+        <link rel="stylesheet" href="home.css">
+    </head>
+    <body>
+        <div class="one">
+             <h1>My portfolio</h1>
+             <div class="navigation">
+             <nav>
+               <button onclick="showSection('home', this)" class="active" style="color:white; text-decoration:none;">Home</button>
+               <button onclick="showSection('about', this)" style="margin-left:20px; color:white; text-decoration:none;">About</button>
+               <button onclick="showSection('skills', this)" style="margin-left:20px; color:white; text-decoration:none;">Skills</button>
+               <button onclick="showSection('education', this)" style="margin-left:20px; color:white; text-decoration:none;">Education</button>
+               <button onclick="showSection('projects', this)" style="margin-left:20px; color:white; text-decoration:none;" >My projects</button>
+               <button onclick="showSection('contact', this)" style="margin-left:20px; color:white; text-decoration:none;">Contact</button>
+             </nav>
+             </div>
+        </div>
+        <div id="home" class="section active-section">
+        <div class="image">
+        <img src="images\my photo.jpg" alt="no image">
+        </div>
+        <div class="name">
+        <h2>M.Dharanees</h2>
+        <h2>Frontend developer</h2>
+        </div>
+        <div class="biodata">
+        <span class="bio">
+        <h2>Github : DHARANEES1026</h2>
+        <h2>Linkedin : <a href="https://www.linkedin.com/in/dharanees-manigandan-b66484204" target="_blank">Dharanees Manigandan</a></h2>
+        <h2>Contact : 9345280877</h2>
+        <h2>Email : dharanees4732@gmail.com</h2>
+        <a href="images\Resumee.pdf" target="_blank"><h2>My resume</h2></a>
+        </span>
+        </div>
+        </div>
+        <div id="about" class="section">
+        <div class="about">
+          <p>I am M.Dharanees coming from Dharapuram i have done my BCA degree in RVS college of arts and science and i am doing MCA in RVS college of arts and science.My aim is to become a web developer so i am choosing computer courses in my college.</p>
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/nzOZ5AlL57o?si=PG5CjP7dFUlSMwWX" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+        </div>
+        <div id="skills" class="section">
+        <div class="skills">
+            <h2 class="skil">Skills</h2>
+            <div class="skill"><h2>HTML & CSS</h2></div>
+            <div class="skill"><h2>Javascript</h2></div>
+        </div>
+        </div>
+        <div id="education" class="section">
+        <div class="education">
+          <h2 class="studytitle">Education</h2>
+           <div class="educ">
+            <h2>MCA</h2>
+            <h2>RVS college of arts and science</h2>
+           </div>
+           <div class="educat">
+           <div class="educa">
+            <h2>BCA</h2>
+            <h2>RVS college of arts and science</h2>
+            <h2>2022-2025 : 75%</h2>
+           </div>
+           </div>
+           <div class="educ">
+            <h2>12th standard</h2>
+            <h2>Ponnu matriculation higher secondary school</h2>
+            <h2>2021-2022 : 94%</h2>
+           </div>
+           <div class="educ">
+            <h2>10th standard</h2>
+            <h2>Ponnu matriculation higher secondary school</h2>
+            <h2>2019-2020 : 93%</h2>
+           </div>
+        </div>
+        </div>
+        <div id="projects" class="section">
+        <h2 class="projecttitle">Projects</h2>
+        <div class="proj">
+        <div id="projects-list">
+    <div class="project">
+      <h2>Pacman</h2>
+      <button onclick="runProject('https://dharanees1026.github.io/Pacman/')">Run</button>
+    </div>
+
+    <div class="project">
+      <h2>Hanoi tower</h2>
+      <button onclick="runProject(' https://dharanees1026.github.io/Hanoi-tower/')">Run</button>
+    </div>
+
+    <div class="project">
+      <h2>Map marker</h2>
+      <button onclick="runProject(' https://dharanees1026.github.io/Map-marker/')">Run</button>
+    </div>
+  </div>
+  <div id="runner">
+    <iframe id="project-frame" src="" frameborder="0"></iframe>
+  </div>
+  </div>
+  </div>
+  <div id="contact" class="section">
+  <div class="contact">
+   <h1>Contact Me</h1>
+
+  <form id="contact-form">
+    <input type="text" id="name" name="from_name" placeholder="Your Name" required>
+    <input type="email" id="email" name="from_email" placeholder="Your Email" required>
+    <textarea id="message" name="message" placeholder="Your Message" rows="5" required></textarea>
+    <button type="submit">Send</button>
+  </form>
+   </div>
+   </div>
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+  <script src="script.js"></script>
+    </body>
+</html>
